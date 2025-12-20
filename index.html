@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spatial-VLN</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+  background: #f7f9fc;
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #1a1a1a;
+}
+
+/* ===== Top Banner (Hero Section) ===== */
+.hero {
+  background: white;
+  color: #142f5f;
+  padding: 60px 20px; /* 减少 hero 高度 */
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.0em; /* 缩小标题 */
+  font-weight: 500;
+  margin-bottom: 16px;
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.4;
+}
+
+.hero .authors {
+  font-size: 0.95em;
+  opacity: 0.8;
+  margin-bottom: 20px;
+  line-height: 1.6;
+  max-width: 750px;
+  margin: auto;
+}
+
+.btn-group {
+  margin-top: 25px;
+}
+
+.btn {
+  display: inline-block;
+  margin: 6px;
+  padding: 10px 20px;
+  background: #f7f9fc;
+  color: #142f5f;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  border: 2px solid #f7f9fc;
+  transition: all .3s ease;
+}
+
+.btn:hover {
+  background: #142f5f;
+  color: white;
+  border-color: #142f5f;
+}
+
+/* Section Title */
+h2 {
+  font-size: 2em;
+  font-weight: 700;
+  color: #142f5f;
+  margin-top: 60px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.section-sub {
+  text-align: center;
+  color: #5f738c;
+  margin-bottom: 40px;
+  font-size: 1em;
+}
+
+/* ===== Abstract & Method Sections ===== */
+.content-section {
+  max-width: 800px;
+  margin: 0 auto 60px auto;
+  padding: 0 20px;
+}
+
+.content-section.abstract p,
+.content-section.abstract ul,
+.content-section.abstract li {
+  font-size: 0.85em;      /* 比之前更小 */
+  line-height: 1.7;       /* 保持行高，阅读舒适 */
+  color: #334155;
+  text-align: justify;  
+}
+
+.card video {
+  width: 100%;
+  height: auto;       /* 保持原始比例 */
+  display: block;
+  border-radius: 12px; /* 可选，圆角效果 */
+  object-fit: contain;  /* 确保视频完整显示，留空白边 */
+}
+
+
+
+.content-section h3 {
+  font-size: 1.6em;
+  font-weight: 600;
+  color: #142f5f;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.content-section p {
+  font-size: 1em;
+  line-height: 1.7;
+  color: #334155;
+  margin-bottom: 20px;
+}
+
+.content-section ul {
+  margin-left: 24px;
+  list-style-type: disc;
+}
+
+/* ===== GIF Gallery 保持原样 ===== */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  max-width: 1600px;
+  padding: 0 40px;
+  margin: 0 auto;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(0,0,0,0.08);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+  transition: all .32s ease;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 14px 32px rgba(0,0,0,0.18);
+  border-color: #3b5bdb80;
+}
+
+.card img {
+  width: 100%;
+  display: block;
+  background: #e5e8f1;
+}
+
+footer {
+  margin-top: 80px;
+  text-align: center;
+  color: #6b7b8d;
+  font-size: 0.95em;
+  padding-bottom: 60px;
+}
+
+.method-figure {
+  max-width: 1200px; /* 或者 1000px，根据需要调整 */
+  margin: 30px auto; /* 上下间距，水平居中 */
+}
+
+.method-figure img {
+  width: 100%;      /* 图片占满父容器宽度 */
+  height: auto;     /* 保持纵横比 */
+  display: block;
+  border-radius: 12px; /* 可选，圆角效果 */
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1); /* 可选，轻微阴影 */
+}
+
+/* 新增样式：用于画廊中的子标题 */
+.gallery-subtitle {
+  grid-column: 1 / -1;
+  margin-bottom: 20px;
+}
+
+.gallery-subtitle h3 {
+  font-size: 1.6em;
+  font-weight: 600;
+  color: #142f5f;
+  margin-bottom: 12px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.gallery-subtitle:first-child h3 {
+  margin-top: 0;
+}
+
+
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- ===== HERO SECTION ===== -->
+  <div class="hero">
+    <h1>Spatial-VLN: A Perception-Guided Exploration Zero-Shot Framework for Spatial Challenges in Vision-and-Language Navigation</h1>
+    
+    <div class="authors" style="font-size:1em; opacity:0.85; line-height:1.5; max-width:800px; margin:auto;">
+      Lu Yue<sup>†</sup>, Yue Fan<sup>†</sup>, Shiwei Lian, Yu Zhao, Xiaolong Liu, Jiaxin Yu, Liang Xie, Erwei Yin<sup>*</sup>, Feitian Zhang<sup>*</sup><br><br>
+      <!-- <sup>†</sup>These authors contributed equally to this work.<br><br> -->
+      Department of Advanced Manufacturing and Robotics, State Key Laboratory of Turbulence and Complex Systems, College of Engineering, Peking University<br>
+      Defense Innovation Institute, Academy of Military Sciences<br>
+      Tianjin Artificial Intelligence Innovation Center<br>
+  
+    </div>
+
+    <!-- <p>A short introduction of your project. Explain purpose, contribution, and highlight results.</p> -->
+
+    <div class="btn-group">
+      <a class="btn" href="https://github.com/yueluhhxx/Spatial-VLN" target="_blank">💻 Code</a>
+      <a class="btn" href="#" target="_blank">📄 Paper</a>
+    </div>
+  </div>
+
+  <!-- ===== ABSTRACT SECTION ===== -->
+
+  <div class="content-section abstract">
+    <h3>Abstract</h3>
+    <p>
+      Zero-shot Vision-and-Language Navigation (VLN) agents built upon Large Language Models (LLMs) exhibit strong generalization capability, yet their performance remains constrained by an overreliance on linguistic reasoning at the expense of spatial perception. To address this limitation, we focus on complex, perceptually rich continuous environments and systematically categorize the key perceptual bottlenecks into three critical spatial challenge tasks: door interaction, multi-room navigation, and ambiguous instruction execution, where existing methods consistently suffer high failure rates.
+      We present Spatial-VLN, a perception-guided exploration framework designed to overcome these challenges. The framework consists of two main modules. The spatial perception enhancement module integrates panoramic filtering with specialized door and region experts to produce spatially coherent, cross-view consistent perceptual representations. Building on this foundation, the exploration-based multi-LLM reasoning module employs parallel LLM experts that respectively focus on waypoint-level semantic variations and region-level spatial transitions. When discrepancies arise between expert predictions, a query-and-explore mechanism is activated, prompting the agent to actively probe critical areas and resolve perceptual ambiguities.
+      Experiments on VLN-CE demonstrate that Spatial-VLN achieves state-of-the-art performance using only low-cost LLMs. Furthermore, to validate real-world applicability, we introduce a value-based waypoint sampling strategy that effectively bridges the Sim2Real gap. Extensive real-world evaluations confirm that our framework delivers superior generalization and robustness in complex, cluttered environments.
+    </p>
+  </div>
+
+  <!-- ===== METHOD SECTION ===== -->
+  <div class="content-section abstract">
+    <h3>Method</h3>
+    <p>
+      The proposed approach uses a combination of visual perception, language grounding, and
+      sequential decision-making. Key components include:</p>
+      <ul>
+        <li>Scene understanding via RGB-D perception.</li>
+        <li>Instruction parsing and mapping to navigation actions.</li>
+        <li>Multi-expert decision-making to handle ambiguity and cross-room tasks.</li>
+      </ul>
+    <p>
+      This pipeline allows the agent to navigate complex indoor layouts with minimal supervision.
+    </p>
+    <div class="method-figure">
+      <img src="mp4/main_method.jpg" alt="Method Illustration">
+    </div>
+
+   
+  </div>
+
+  <!-- ===== GIF RESULTS SECTION ===== -->
+
+  <!-- ===== GIF RESULTS SECTION ===== -->
+<h2>Real-World Visual Results</h2>
+<div class="section-sub">Qualitative outcomes captured from diverse indoor environments</div>
+
+<div class="gallery">
+  <!-- Home Environment -->
+  <div class="gallery-subtitle">
+    <h3>—— Home Environment ——</h3>
+  </div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/minsu1.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/minsu10.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/minsu11.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/minsu12.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/minsu13.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/minsu14-F.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/minsu15-F.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/minsu2.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/minsu3.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/minsu4.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/minsu5.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/minsu6.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/minsu7.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/minsu8.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/minsu9.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/minsu-simple-1.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/minsu-simple-2.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/minsu-simple-3.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/minsu-simple-4.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/minsu-simple-5.mp4"></video></div>
+
+  <!-- Office Environment -->
+  <div class="gallery-subtitle">
+    <h3>—— Office Environment ——</h3>
+  </div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/休闲1.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/休闲2-s.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/休闲区3.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/办公区1.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/电梯-走廊-办公区-s.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/走廊-s.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/走廊-休闲区-s-2.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/走廊-休闲区-s.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/走廊-办公区域-s.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/走廊-电梯-s.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/走廊-门-2.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/走廊-门-3.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/走廊-门.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/走廊1.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/走廊2.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/走廊3-s.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/走廊4.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/走廊5.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/走廊-用餐区-s.mp4"></video></div>
+  <div class="card"><video autoplay loop muted playsinline src="mp4/走廊-展览区-s.mp4"></video></div>
+</div>
+
+
+  <footer>
+    &copy; 2025 Lu Yue, Yue Fan. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
