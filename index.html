@@ -119,7 +119,7 @@ h2 {
 }
 
 .content-section p {
-  font-size: 1em;
+  font-size: 1.2em;
   line-height: 1.7;
   color: #334155;
   margin-bottom: 20px;
@@ -201,6 +201,39 @@ footer {
 .gallery-subtitle:first-child h3 {
   margin-top: 0;
 }
+/* Abstract 标题独立 */
+.abstract-title {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+/* 左右布局 */
+.abstract-layout {
+  display: flex;
+  gap: 40px;
+  align-items: center;   /* 顶对齐，不下沉 */
+}
+
+/* 左图：给它足够权重 */
+.abstract-figure {
+  flex: 0 35%;              /* 👈 图稍微大一点 */
+}
+
+.abstract-figure img {
+  width: 105%;
+  height: auto;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+/* 右侧正文 */
+.abstract-text {
+  flex: 1;
+}
+.abstract-text p {
+  text-indent: 2em;   /* 首行缩进两格 */
+}
 
 
 
@@ -235,27 +268,44 @@ footer {
   <!-- ===== ABSTRACT SECTION ===== -->
 
   <div class="content-section abstract">
-    <h3>Abstract</h3>
-    <p>
-      Zero-shot Vision-and-Language Navigation (VLN) agents built upon Large Language Models (LLMs) exhibit strong generalization capability, yet their performance remains constrained by an overreliance on linguistic reasoning at the expense of spatial perception. To address this limitation, we focus on complex, perceptually rich continuous environments and systematically categorize the key perceptual bottlenecks into three critical spatial challenge tasks: door interaction, multi-room navigation, and ambiguous instruction execution, where existing methods consistently suffer high failure rates.
-      We present Spatial-VLN, a perception-guided exploration framework designed to overcome these challenges. The framework consists of two main modules. The spatial perception enhancement module integrates panoramic filtering with specialized door and region experts to produce spatially coherent, cross-view consistent perceptual representations. Building on this foundation, the exploration-based multi-LLM reasoning module employs parallel LLM experts that respectively focus on waypoint-level semantic variations and region-level spatial transitions. When discrepancies arise between expert predictions, a query-and-explore mechanism is activated, prompting the agent to actively probe critical areas and resolve perceptual ambiguities.
-      Experiments on VLN-CE demonstrate that Spatial-VLN achieves state-of-the-art performance using only low-cost LLMs. Furthermore, to validate real-world applicability, we introduce a value-based waypoint sampling strategy that effectively bridges the Sim2Real gap. Extensive real-world evaluations confirm that our framework delivers superior generalization and robustness in complex, cluttered environments.
-    </p>
+    <h3 class="abstract-title">Abstract</h3>
+  
+    <div class="abstract-layout">
+      <div class="abstract-figure">
+        <p>
+        <img src="mp4/motivation.jpg" alt="Abstract Overview">
+        </p>
+      </div>
+  
+      <div class="abstract-text">
+        <p>
+          Zero-shot VLN agents built on Large Language Models (LLMs) show strong generalization, but their performance is limited by an overreliance on linguistic reasoning and insufficient spatial perception. To address this limitation, we focus on complex, perceptually rich continuous environments and systematically categorize the key perceptual bottlenecks into three key spatial challenges: door interaction, multi-room navigation, and ambiguous instruction execution, where existing methods consistently suffer high failure rates. We present Spatial-VLN, aperception-guided exploration framework designed to overcomethese challenges. The framework consists of two main modules.The Spatial Perception Enhancement (SPE) module integratespanoramic filtering with specialized door and region expertsto produce spatially coherent, cross-view consistent perceptualrepresentations. Building on this foundation, our Explored Multi-expert Reasoning (EMR) module uses parallel LLM expertsto address waypoint-level semantics and region-level spatialtransitions. When discrepancies arise between expert predictions,a query-and-explore mechanism is activated, prompting the agentto actively probe critical areas and resolve perceptual ambiguities. Experiments on VLN-CE demonstrate that Spatial-VLNachieves state-of-the-art performance using only low-cost LLMs.Furthermore, to validate real-world applicability, we introduce avalue-based waypoint sampling strategy that effectively bridgesthe Sim2Real gap. Extensive real-world evaluations confirm thatour framework delivers superior generalization and robustnessin complex, cluttered environments. 
+        </p>
+      </div>
+    </div>
   </div>
 
   <!-- ===== METHOD SECTION ===== -->
   <div class="content-section abstract">
     <h3>Method</h3>
+
     <p>
-      The proposed approach uses a combination of visual perception, language grounding, and
-      sequential decision-making. Key components include:</p>
-      <ul>
-        <li>Scene understanding via RGB-D perception.</li>
-        <li>Instruction parsing and mapping to navigation actions.</li>
-        <li>Multi-expert decision-making to handle ambiguity and cross-room tasks.</li>
-      </ul>
+      The architecture of the proposed <strong>Spatial-VLN</strong> framework comprises two core components:
+    </p>
+    
+    <ul>
+      <li>
+        <strong>Spatial Perception Enhancement (SPE) module.</strong>
+        This module generates spatially consistent semantic descriptions while enriching spatial attributes related to door states and region-level transitions.
+      </li>
+      <li>
+        <strong>Explored Multi-expert Reasoning (EMR) module.</strong>
+        Based on the enhanced perception, this module performs dual-expert reasoning by aligning waypoint-level semantic inferences with region-level spatial transitions. When inconsistencies arise between expert decisions, an active exploration mechanism is triggered to resolve ambiguities.
+      </li>
+    </ul>
+    
     <p>
-      This pipeline allows the agent to navigate complex indoor layouts with minimal supervision.
+      Together, these two components enable robust and adaptive navigation by explicitly integrating spatial perception with exploration-driven multi-expert reasoning.
     </p>
     <div class="method-figure">
       <img src="mp4/main_method.jpg" alt="Method Illustration">
