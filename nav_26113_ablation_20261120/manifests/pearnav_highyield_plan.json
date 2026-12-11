@@ -1,0 +1,60 @@
+{
+  "core143": {
+    "M1_missing": 13,
+    "M2": 30,
+    "M3": 100
+  },
+  "m1_missing_ids": [
+    "677",
+    "781",
+    "804",
+    "824",
+    "842",
+    "1056",
+    "1071",
+    "1084",
+    "1092",
+    "1106",
+    "1117",
+    "1142",
+    "1148"
+  ],
+  "m1_prior_completed_subset_ids": [
+    "11",
+    "166",
+    "176",
+    "207",
+    "232",
+    "259",
+    "308",
+    "362",
+    "411",
+    "516",
+    "526",
+    "546",
+    "586",
+    "620",
+    "698",
+    "721",
+    "748"
+  ],
+  "mechanism30_manifest_sha256": "5475c3a588ca1f198f37081a0d05233d3ee140dede43e9a63d6eb1995a46944f",
+  "model": "qwen3.7-max",
+  "new_rollout_count": 233,
+  "official100_manifest_sha256": "018fda52d4aa115636940c3f5b25b3bd334d57800562fe5a4dd26cb8a0d94bdf",
+  "policy90": {
+    "E2": 30,
+    "E3": 30,
+    "E4": 30
+  },
+  "prior_result_directories": {
+    "E1": "/mnt/oss/project/navid/llmnav/yl_nav/llmnav/nav_26113_ablation_20261120/eval_results/mechanism210_E1_qwen37max_8ppu_dlc4va1vve0h75x4_20261120T025620Z",
+    "E2_failed": "/mnt/oss/project/navid/llmnav/yl_nav/llmnav/nav_26113_ablation_20261120/eval_results/mechanism210_E2_qwen37max_8ppu_dlc4va1vve0h75x4_20261120T025620Z",
+    "M0": "/mnt/oss/project/navid/llmnav/yl_nav/llmnav/nav_26113_ablation_20261120/eval_results/core400_M0_qwen37max_8ppu_dlc4bav4b2trmvm4_20261120T025619Z",
+    "M1": "/mnt/oss/project/navid/llmnav/yl_nav/llmnav/nav_26113_ablation_20261120/eval_results/core400_M1_qwen37max_8ppu_dlc4bav4b2trmvm4_20261120T025619Z",
+    "S1": "/mnt/oss/project/navid/llmnav/yl_nav/llmnav/nav_26113_ablation_20261120/eval_results/mechanism210_S1_qwen37max_8ppu_dlc4va1vve0h75x4_20261120T025620Z",
+    "S2": "/mnt/oss/project/navid/llmnav/yl_nav/llmnav/nav_26113_ablation_20261120/eval_results/mechanism210_S2_qwen37max_8ppu_dlc4va1vve0h75x4_20261120T025620Z",
+    "S3": "/mnt/oss/project/navid/llmnav/yl_nav/llmnav/nav_26113_ablation_20261120/eval_results/mechanism210_S3_qwen37max_8ppu_dlc4va1vve0h75x4_20261120T025620Z"
+  },
+  "source_sha256": "42bd8a1a2b4ae059241554bb548c4b50aaa979dc1fb95ddce30aaad4b6294cd5"
+}

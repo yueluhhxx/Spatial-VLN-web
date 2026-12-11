@@ -1,0 +1,29 @@
+{
+  "dataset": "R2R-CE v1.3 preprocessed",
+  "split": "val_unseen",
+  "seed": 20261016,
+  "selection": "random.Random(seed).sample(numerically_sorted_episode_ids, 20), frozen before any rollout",
+  "dataset_sha256": "1767a407e2c8a011fbb7abece76cd64c5b39ff9fa0e9e340ebdce5a490d167c3",
+  "episode_ids": [
+    "274",
+    "1492",
+    "1149",
+    "1055",
+    "1360",
+    "1395",
+    "841",
+    "1122",
+    "608",
+    "910",
+    "357",
+    "202",
+    "1449",
+    "1202",
+    "1739",
+    "1078",
+    "473",
+    "1086",
+    "552",
+    "109"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "archive_name": "Spatial-VLN-main.zip",
+  "archive_sha256": "19ba226e1aec9b41e5cecdc3e324492da23733a4de27d116dff93aacaa63718f",
+  "archive_comment": "8d4ba30d4f64b99d455f3c5d13c7f3706f09a3e3",
+  "archive_file_count": 254,
+  "paper_sha256_before_modification": "b787f1bf743e888a455ebc87d2e23ba1b506de9cb3cc21d603ca31123a35b6cd",
+  "paper_modified": false,
+  "large_archive_assets": "/raid/data/lu_ckpt/spatialvln/archive_assets",
+  "note": "Legacy scripts had embedded credentials replaced by environment lookups. New implementation is in spatialvln/."
+}

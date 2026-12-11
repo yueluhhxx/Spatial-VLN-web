@@ -1,0 +1,24 @@
+{
+  "dataset": "Open-Nav official R2R-CE 100: missing M1 IDs within frozen mechanism30",
+  "dataset_sha256": "742f0d064756fba5b530bf0a682ff51928716f1a93a6521e63ae5c43214f893c",
+  "episode_ids": [
+    "677",
+    "781",
+    "804",
+    "824",
+    "842",
+    "1056",
+    "1071",
+    "1084",
+    "1092",
+    "1106",
+    "1117",
+    "1142",
+    "1148"
+  ],
+  "episode_ids_sha256": "293369e253b33e9069ae0d5cbccde1ca0acbdd90dfa2637de9bcec971fc127af",
+  "mechanism_manifest_sha256": "5475c3a588ca1f198f37081a0d05233d3ee140dede43e9a63d6eb1995a46944f",
+  "prior_m1_config_sha256": "61043eb96aaadaef674a1d67cd160222566bf2cab27b92fed462551daad3b0ca",
+  "reference_sha256": "1b9497dc1aa6ab68073976f9678ac42a154b393edd9d0b0450d0ac90841f684c",
+  "selection": "fixed mechanism30 minus validated prior M1 completions; original mechanism order"
+}

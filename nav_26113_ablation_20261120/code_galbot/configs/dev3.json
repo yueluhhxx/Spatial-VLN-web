@@ -1,0 +1,12 @@
+{
+  "dataset": "R2R-CE v1.3 preprocessed",
+  "split": "val_seen",
+  "seed": 20261016,
+  "selection": "independent validation smoke/development, not fixed20",
+  "dataset_sha256": "e52a19e08a2f6f936f61b021cf4a0e17ddb8685f8807c60ba6382a61e2463df0",
+  "episode_ids": [
+    "137",
+    "746",
+    "575"
+  ]
+}
